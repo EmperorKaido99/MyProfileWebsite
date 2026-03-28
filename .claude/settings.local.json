@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --src-dir --use-npm --import-alias \"@/*\" --yes)",
+      "Bash(npx create-next-app@14 . --typescript --tailwind --app --src-dir --use-npm --import-alias \"@/*\" --yes)",
+      "Read(//c/Users/muras/OneDrive/Documentos/GitHub/**)",
+      "Bash(npx create-next-app@14 my-profile-website --typescript --tailwind --app --src-dir --use-npm --import-alias \"@/*\" --yes)",
+      "Bash(npx create-next-app@14 my-profile-website --typescript --tailwind --app --src-dir --use-npm --import-alias \"@/*\" --eslint --yes)",
+      "Bash(cp -r my-profile-website/src my-profile-website/public my-profile-website/package.json my-profile-website/package-lock.json my-profile-website/tsconfig.json my-profile-website/tailwind.config.ts my-profile-website/next.config.mjs my-profile-website/postcss.config.mjs my-profile-website/next-env.d.ts MyProfileWebsite/)",
+      "Bash(cp -r my-profile-website/node_modules MyProfileWebsite/)",
+      "Bash(cp -r my-profile-website/src my-profile-website/package.json my-profile-website/package-lock.json my-profile-website/tsconfig.json my-profile-website/tailwind.config.ts my-profile-website/next.config.mjs my-profile-website/postcss.config.mjs my-profile-website/next-env.d.ts MyProfileWebsite/)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
