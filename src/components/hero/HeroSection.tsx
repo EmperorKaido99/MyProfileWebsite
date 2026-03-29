@@ -74,7 +74,7 @@ function ArcadeOverlay({ reduced }: { reduced: boolean }) {
       <motion.span
         {...fadeUp(0.2)}
         {...override}
-        className="font-sans text-[10px] tracking-[0.44em] uppercase text-white/40 mb-5"
+        className="font-sans text-[13px] tracking-[0.44em] uppercase text-white/40 mb-5"
       >
         Hi, I&apos;m
       </motion.span>
@@ -93,7 +93,7 @@ function ArcadeOverlay({ reduced }: { reduced: boolean }) {
       <motion.p
         {...fadeUp(0.68)}
         {...override}
-        className="font-sans font-light text-[11px] tracking-[0.32em] uppercase text-white/45 mt-4 mb-9"
+        className="font-sans font-light text-[14px] tracking-[0.32em] uppercase text-white/45 mt-4 mb-9"
       >
         Full Stack Developer
       </motion.p>
@@ -139,7 +139,7 @@ function RobotOverlay({ reduced }: { reduced: boolean }) {
       <motion.p
         {...fadeUp(0.15)}
         {...override}
-        className="font-sans text-[10px] tracking-[0.42em] uppercase text-white/35 mb-4"
+        className="font-sans text-[13px] tracking-[0.42em] uppercase text-white/35 mb-4"
       >
         Engineered with precision
       </motion.p>
@@ -179,7 +179,7 @@ function HelmetOverlay({ reduced }: { reduced: boolean }) {
       <motion.p
         {...fadeUp(0.15)}
         {...override}
-        className="font-sans text-[10px] tracking-[0.42em] uppercase text-white/35 mb-4"
+        className="font-sans text-[13px] tracking-[0.42em] uppercase text-white/35 mb-4"
       >
         Driven by curiosity
       </motion.p>
@@ -198,7 +198,7 @@ function HelmetOverlay({ reduced }: { reduced: boolean }) {
       <motion.p
         {...fadeUp(0.52)}
         {...override}
-        className="font-sans font-light text-lg text-white/60 text-center px-6 max-w-xl mt-4"
+        className="font-sans font-light text-2xl text-white/60 text-center px-6 max-w-xl mt-4"
       >
         Where code meets defense.
       </motion.p>

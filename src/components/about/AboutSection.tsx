@@ -16,6 +16,7 @@ const stats = [
   { value: '6+',   label: 'Years Experience' },
   { value: 'UE5',  label: 'Unreal Engine' },
   { value: 'AWS',  label: 'Cloud Certified' },
+  { value: 'DS',   label: 'Data Science' },
   { value: 'ZA',   label: 'South Africa' },
 ]
 
@@ -26,6 +27,8 @@ const highlights = [
   'AWS certified cloud practitioner',
   'Digital art & Adobe Creative Suite',
   'IT security & infrastructure',
+  'Data science & lake/warehouse architecture',
+  'Microsoft Fabric & Jupyter notebooks',
 ]
 
 const links = [
@@ -127,7 +130,8 @@ export default function AboutSection() {
           >
             I&apos;m a software and video game developer from South Africa with 6+ years of experience
             across both disciplines. I blend engineering rigour with creative expression — from
-            building full-stack web and mobile apps to crafting immersive game worlds in Unreal Engine.
+            building full-stack web and mobile apps to crafting immersive game worlds in Unreal Engine,
+            and analysing complex datasets with modern data engineering tools.
           </motion.p>
 
           {/* Secondary bio */}
@@ -139,8 +143,8 @@ export default function AboutSection() {
             custom={0.4}
             className="font-sans text-white/45 leading-[1.75] text-[0.9rem]"
           >
-            My toolkit spans cloud infrastructure, 3D modeling, animation, rigging, digital art, and
-            video editing. I thrive at the intersection of technology and creativity — currently deepening
+            My toolkit spans cloud infrastructure, 3D modeling, animation, rigging, digital art,
+            video editing, and data science (lakehouses, warehouses, Microsoft Fabric, Jupyter notebooks). I thrive at the intersection of technology and creativity — currently deepening
             my TypeScript expertise and actively building{' '}
             <span className="text-[#6ee7f7]/75">ALT Earth</span>, an original game project.
           </motion.p>
