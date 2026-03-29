@@ -50,7 +50,10 @@
       "Bash(FFMPEG=\"/c/Users/muras/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/ffmpeg.exe\" BASE=\"/c/Users/muras/OneDrive/Documentos/GitHub/MyProfileWebsite\" \"$FFMPEG\" -i \"$BASE/videos/robot-open.mp4\" -vf \"crop=iw:ih-40:0:0\" -c:v libwebp -quality 80 \"$BASE/public/frames/robot-open/frame-%04d.webp\")",
       "Bash(FFMPEG=\"/c/Users/muras/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/ffmpeg.exe\" BASE=\"/c/Users/muras/OneDrive/Documentos/GitHub/MyProfileWebsite\" \"$FFMPEG\" -i \"$BASE/videos/robot-close.mp4\" -vf \"crop=iw:ih-40:0:0\" -c:v libwebp -quality 80 \"$BASE/public/frames/robot-close/frame-%04d.webp\")",
       "Bash(FFMPEG=\"/c/Users/muras/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/ffmpeg.exe\" BASE=\"/c/Users/muras/OneDrive/Documentos/GitHub/MyProfileWebsite\" \"$FFMPEG\" -i \"$BASE/videos/helmet-open.mp4\" -vf \"crop=iw:ih-40:0:0\" -c:v libwebp -quality 80 \"$BASE/public/frames/helmet-open/frame-%04d.webp\")",
-      "Bash(FFMPEG=\"/c/Users/muras/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/ffmpeg.exe\" BASE=\"/c/Users/muras/OneDrive/Documentos/GitHub/MyProfileWebsite\" \"$FFMPEG\" -i \"$BASE/videos/Helmet End.mp4\" -vf \"crop=iw:ih-40:0:0\" -c:v libwebp -quality 80 \"$BASE/public/frames/helmet-close/frame-%04d.webp\")"
+      "Bash(FFMPEG=\"/c/Users/muras/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/ffmpeg.exe\" BASE=\"/c/Users/muras/OneDrive/Documentos/GitHub/MyProfileWebsite\" \"$FFMPEG\" -i \"$BASE/videos/Helmet End.mp4\" -vf \"crop=iw:ih-40:0:0\" -c:v libwebp -quality 80 \"$BASE/public/frames/helmet-close/frame-%04d.webp\")",
+      "Bash(npx tsc:*)",
+      "Bash(echo {\"\"extends\"\":\"\"next/core-web-vitals\"\"})",
+      "Bash(npx next:*)"
     ]
   }
 }

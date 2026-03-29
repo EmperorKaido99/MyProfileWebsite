@@ -1,25 +1,21 @@
+import HeroSection from '@/components/hero/HeroSection'
+import { ProjectsSection } from '@/components/projects/ProjectsSection'
+import AboutSection from '@/components/about/AboutSection'
+import SkillsSection from '@/components/skills/SkillsSection'
+import { ContactSection } from '@/components/contact/ContactSection'
+
 export default function Home() {
   return (
     <>
-      <section id="hero" className="min-h-screen flex items-center justify-center border-b border-white/10">
-        <p className="text-white/40 font-sans text-sm tracking-widest uppercase">Hero — 3D scene coming soon</p>
-      </section>
+      <HeroSection />
 
-      <section id="projects" className="min-h-screen flex items-center justify-center border-b border-white/10">
-        <p className="text-white/40 font-sans text-sm tracking-widest uppercase">Projects — coming soon</p>
-      </section>
+      <ProjectsSection />
 
-      <section id="about" className="min-h-screen flex items-center justify-center border-b border-white/10">
-        <p className="text-white/40 font-sans text-sm tracking-widest uppercase">About — coming soon</p>
-      </section>
+      <AboutSection />
 
-      <section id="skills" className="min-h-screen flex items-center justify-center border-b border-white/10">
-        <p className="text-white/40 font-sans text-sm tracking-widest uppercase">Skills — coming soon</p>
-      </section>
+      <SkillsSection />
 
-      <section id="contact" className="min-h-screen flex items-center justify-center">
-        <p className="text-white/40 font-sans text-sm tracking-widest uppercase">Contact — coming soon</p>
-      </section>
+      <ContactSection />
     </>
   )
 }

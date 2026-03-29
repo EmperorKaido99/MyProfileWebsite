@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Syne, DM_Sans } from 'next/font/google'
+import { Navigation } from '@/components/ui/Navigation'
 import './globals.css'
 
 const syne = Syne({
@@ -15,7 +16,7 @@ const dmSans = DM_Sans({
 })
 
 export const metadata: Metadata = {
-  title: 'Your Name — Developer Portfolio',
+  title: 'MalaKai Mathins — Developer Portfolio',
   description: 'A premium developer portfolio showcasing projects, skills, and experience.',
 }
 
@@ -33,6 +34,7 @@ export default function RootLayout({
         >
           Skip to content
         </a>
+        <Navigation />
         <main id="main-content" className="min-h-screen">
           {children}
         </main>
