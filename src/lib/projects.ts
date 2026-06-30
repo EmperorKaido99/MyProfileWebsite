@@ -9,6 +9,7 @@ export const PROJECTS: Project[] = [
     tags: ['TypeScript', 'CSS'],
     image: '/images/projects/equishift.webp',
     liveUrl: 'https://equishift-assistant.netlify.app/',
+    githubUrl: 'https://github.com/EmperorKaido99',
     featured: true,
   },
   {
@@ -19,6 +20,7 @@ export const PROJECTS: Project[] = [
     tags: ['TypeScript', 'Python', 'PostgreSQL', 'HTML', 'CSS'],
     image: '/images/projects/crime-spots.webp',
     liveUrl: 'https://crimespot-cpt.vercel.app/',
+    githubUrl: 'https://github.com/EmperorKaido99',
     featured: true,
   },
   {
@@ -29,6 +31,7 @@ export const PROJECTS: Project[] = [
     tags: ['Python', 'FastAPI', 'TypeScript', 'Next.js'],
     image: '/images/projects/worldcup-predictor.webp',
     liveUrl: 'https://worldcup2026-predictor-rouge.vercel.app/',
+    githubUrl: 'https://github.com/EmperorKaido99',
     featured: true,
   },
 ]
