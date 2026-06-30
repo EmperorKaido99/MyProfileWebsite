@@ -78,7 +78,7 @@ export function ProjectsSection() {
         <FadeInWhenVisible delay={(featured.length + others.length) * 0.1}>
           <div className="mt-12 flex justify-center">
             <a
-              href="https://github.com/example"
+              href="https://github.com/EmperorKaido99"
               target="_blank"
               rel="noopener noreferrer"
               className="
